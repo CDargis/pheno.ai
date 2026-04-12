@@ -1,0 +1,39 @@
+# ─── Go / Backend ───────────────────────────────────────────────────
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# ─── Angular / Frontend ─────────────────────────────────────────────
+node_modules/
+dist/
+.angular/
+.cache/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+
+# ─── AWS CDK ────────────────────────────────────────────────────────
+cdk.out/
+cdk.context.json
+
+# ─── Secrets / Config ───────────────────────────────────────────────
+*.pem
+*.key
+*.pfx
+*.p12
+config.local.*
+*.secret.*
+
+# ─── OS / Editor ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
